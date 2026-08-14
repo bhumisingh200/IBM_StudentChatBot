@@ -1,0 +1,26 @@
+{
+  "college_name": "EduMind Institute of Technology & Science",
+  "academic_year": "2025-2026",
+  "policies": [
+    {
+      "topic": "Bonafide Certificate",
+      "procedure": "To apply for a Bonafide Certificate, log into the Student Portal -> Services -> Request Certificate. Processing time is 2 working days. Required fee: Nil.",
+      "contact": "academic_office@edumind.edu"
+    },
+    {
+      "topic": "Hostel Facilities & Maintenance",
+      "procedure": "For electrical or plumbing complaints, raise a ticket on EduMind Support System under category 'Hostel'. Technicians visit between 4 PM - 6 PM daily.",
+      "warden_contact": "+91-9876543210"
+    },
+    {
+      "topic": "Scholarship Application",
+      "procedure": "Merit and State scholarships require minimum 75% attendance and 8.0 CGPA. Submit income proof & marksheets to Room 102 before September 30th.",
+      "contact": "scholarship@edumind.edu"
+    },
+    {
+      "topic": "Fee Payment & Installments",
+      "procedure": "Semester tuition fees must be paid online via Student Portal payment gateway before 15th of term month. Fine of ₹100/day applies thereafter.",
+      "accounts_contact": "finance@edumind.edu"
+    }
+  ]
+}
